@@ -1,23 +1,15 @@
 # HTML-CSS-Practice
-HTML-CSS-Practice
+# HTML-CSS-Practice
 
-Project: What is Computer?
+Today I learned how to connect one link to another page.
 
-This is my first HTML practice project.
+## What I Learned
+- Linking from one HTML page (`index.html`) to another page (`pagetwo.html`)
+- Adding an external link to another website
+- Understanding basic multi-page navigation
 
-What I learned
-
-- Basic HTML structure
-- HTML headings ("h1")
-- Paragraph tag ("p")
-- HTML document structure
-- Meta charset (UTF-8)
-- Title tag
-
-Technologies Used
-
-- HTML5
-
-Goal
-
-I am learning Web Development through The Odin Project and practising HTML step by step.
+## Project Files
+- `index.html` — Main page containing links
+- `pagetwo.html` — Linked second page
+- `README.md` — Short note on today's practice
+-
