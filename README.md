@@ -19,3 +19,11 @@ A practice repository for learning HTML5 structure and core CSS styling concepts
 1. Clone or download the repository.
 2. Open `index.html` in any web browser (or run it with Live Server in VS Code)[span_10](start_span)[span_10](end_span).
 3.
+
+
+<!<<<New Work>>>
+
+
+The grouping selector
+chaning selector
+1- Descendant combinator

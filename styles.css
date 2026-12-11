@@ -11,3 +11,20 @@ p {
     #title {
   background-color: rgb(75, 3, 3);
 }
+
+
+/* New topic */
+
+
+
+.subsection.header {
+    color: brown;
+}
+.subsection#preview {
+    color: green;
+}
+/* Descendant */
+
+.ancestor .contents {
+    color: rgb(187, 32, 218);
+}
