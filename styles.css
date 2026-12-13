@@ -2,7 +2,7 @@ div {
     color: rgb(114, 97, 112);
 }
 p {
-    color:blue
+    color:rgb(8, 8, 8)
 }
  
     .alert-text {
@@ -17,7 +17,7 @@ p {
 
 
 .subsection.header {
-    color: brown;
+    color: rgb(0, 0, 0);
 }
 .subsection#preview {
     color: green;
@@ -25,7 +25,7 @@ p {
 /* Descendant */
 
 .ancestor .contents {
-    color: rgb(187, 32, 218);
+    color: rgb(0, 0, 0);
 }
 
 
