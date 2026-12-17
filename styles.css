@@ -59,17 +59,29 @@ img {
 
 
 /* rule 1 */
-.subsection {
+.subpart {
     color: blue;
 
 }
 
 /* rule 2 */
-.main .list {
+.imp .index {
     color: red;
 }
 
+/* Browser defualt */
 
+button {
+    border: none;
+}
+
+#akshit {
+    color: pink;
+}
+
+.all .dvd {
+    color: green;
+}
 
     
 
