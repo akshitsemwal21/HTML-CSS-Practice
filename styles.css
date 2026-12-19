@@ -1,3 +1,7 @@
+body{
+    background-color:  #fff5d7;
+}
+
 div {
     color: rgb(114, 97, 112);
 }
@@ -37,6 +41,7 @@ p {
     text-align: center;
 }
 .story-text {
+    color: rgb(90, 5, 5);
   font-family: Arial, Helvetica, sans-serif;
   font-size: 18px;
   font-weight: normal;
@@ -48,11 +53,22 @@ img {
   
 }
 
+#headingone {
+    color: darkred;
+    text-align: center;
+    text-decoration: black underline;
+
+}
 #title {
     font-family: "Lora", Georgia, serif;
     font-size: large;
     font-weight: 700;
-    background-color: honeydew;
+    background-color: rgb(242, 240, 255);
+    
+
+}
+.main-heading {
+    text-decoration: black underline; 
 }
 
 
@@ -72,7 +88,8 @@ img {
 /* Browser defualt */
 
 button {
-    border: none;
+    background-color: green;
+     color: black;
 }
 
 #akshit {
@@ -97,7 +114,10 @@ button {
 }
 
 .has-own-color {
-  color: black;
+  color: red ;
+}
+h1 {
+    color: red;
 }
 
     
