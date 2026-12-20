@@ -1,57 +1,4 @@
-body{
-    background-color:  #fff5d7;
-}
 
-div {
-    color: rgb(114, 97, 112);
-}
-p {
-    color:rgb(8, 8, 8)
-}
- 
-    .alert-text {
-     color:    rgb(0, 0, 0);
-    }
-  
-
-
-
-/* New topic */
-
-
-
-.subsection.header {
-    color: rgb(0, 0, 0);
-}
-.subsection#preview {
-    color: green;
-}
-/* Descendant */
-
-.ancestor .contents {
-    color: rgb(0, 0, 0);
-}
-
-
-/* 12/12/2026 */
-.main-heading {
-    font-family: "Times New Roman" Georgia, serif;
-    font-size: 30x;
-    font-weight: 700;
-    text-align: center;
-}
-.story-text {
-    color: rgb(90, 5, 5);
-  font-family: Arial, Helvetica, sans-serif;
-  font-size: 18px;
-  font-weight: normal;
-  text-align: left;
-}
-img {
-  width: 300px;
-  height: auto;
-  
-}
 
 #headingone {
     color: darkred;
@@ -121,6 +68,22 @@ h1 {
 }
 
     
+* {
+    outline: 2px solid red;
+    padding: 20px;
+    border: 4px solid black;
+    margin: 30px;
 
+}
+.story-text {
+    background-color: black;
+    color: white;
+}
+img{
+    padding: auto;
+    border: auto;
+    margin: auto;
+    width: 500px;
+    height: auto;
 
-
+}
