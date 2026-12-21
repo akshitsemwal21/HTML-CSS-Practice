@@ -1,89 +1,11 @@
 
 
-#headingone {
-    color: darkred;
-    text-align: center;
-    text-decoration: black underline;
-
-}
-#title {
-    font-family: "Lora", Georgia, serif;
-    font-size: large;
-    font-weight: 700;
-    background-color: rgb(242, 240, 255);
-    
-
-}
-.main-heading {
-    text-decoration: black underline; 
+.box {
+    display: inline-block;
+    width: 100px;
+    height: 80px;
+    background-color: lightblue;
+    margin: 5px;
+  
 }
 
-
-
-
-/* rule 1 */
-.subpart {
-    color: blue;
-
-}
-
-/* rule 2 */
-.imp .index {
-    color: red;
-}
-
-/* Browser defualt */
-
-button {
-    background-color: green;
-     color: black;
-}
-
-#akshit {
-    color: pink;
-}
-
-.all .dvd {
-    color: green;
-}
-
-.alert {
-    color: green;
-
-}
-.warning {
-    color: orange;
-}
-
-
-#parent {
-  color: red;
-}
-
-.has-own-color {
-  color: red ;
-}
-h1 {
-    color: red;
-}
-
-    
-* {
-    outline: 2px solid red;
-    padding: 20px;
-    border: 4px solid black;
-    margin: 30px;
-
-}
-.story-text {
-    background-color: black;
-    color: white;
-}
-img{
-    padding: auto;
-    border: auto;
-    margin: auto;
-    width: 500px;
-    height: auto;
-
-}
