@@ -1,11 +1,46 @@
+* {
+    color: purple
+}
 
 
-.box {
-    display: inline-block;
-    width: 100px;
-    height: 80px;
-    background-color: lightblue;
-    margin: 5px;
-  
+.alert-text {
+    color: red;
+}
+.alert {
+      font-size: large;
+      text-align: center;
+}
+.alert-warning {
+    background: #fff4cc;
+  color: #664d00;
+
+}
+.alert-error {
+    background: #fff4cc;
+    color: #664d00;
+}
+
+#common {
+    color: blue;
+}
+
+.subsection.header {
+  color: red;
+}
+.subsection.preview {
+    color: black;
+}
+.subsection.header {
+  color: red;
+}
+
+.subsection#preview {
+  color: blue;
+}
+
+/* styles.css */
+
+.ancestor .contents {
+   color: aqua;
 }
 
