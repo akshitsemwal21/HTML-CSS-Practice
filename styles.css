@@ -5,6 +5,9 @@
 
 .alert-text {
     color: red;
+    font-family: "Times New Roman", serif;
+    font-size: 22px;
+    font-weight: 700;
 }
 .alert {
       font-size: large;
