@@ -1,49 +1,36 @@
-* {
-    color: purple
-}
-
-
-.alert-text {
-    color: red;
-    font-family: "Times New Roman", serif;
-    font-size: 22px;
-    font-weight: 700;
-}
-.alert {
-      font-size: large;
-      text-align: center;
-}
-.alert-warning {
-    background: #fff4cc;
-  color: #664d00;
+.subsection {
+  color: blue;
 
 }
-.alert-error {
-    background: #fff4cc;
-    color: #664d00;
-}
 
-#common {
-    color: blue;
-}
-
-.subsection.header {
-  color: red;
-}
-.subsection.preview {
-    color: black;
-}
-.subsection.header {
+.main .list {
   color: red;
 }
 
-.subsection#preview {
+#two {
+  color: pink;
+}
+
+.ID .section {
+  color: black;
+}
+
+/* rule 1 */
+#three {
+  background-color: yellow;
   color: blue;
 }
 
-/* styles.css */
+/* rule 2 */
+.four#five {
+ color: red;
+}
 
-.ancestor .contents {
-   color: aqua;
+#parent {
+  color: red;
+}
+
+.has-own-color {
+  color: blue;
 }
 
