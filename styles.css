@@ -14,8 +14,44 @@
 div img {
   width: 250px;
   height: 150px;
+
 }
 div p {
   flex: 1;
+}
+
+
+
+.flex-box {
+  display: flex;
+}
+
+.flex-box div {
+  background: peachpuff;
+  border: 4px solid brown;
+  height: 100px;
+  flex: 1 1 0%;
   
+}
+
+.flex-box .two {
+  flex: 2 1 0%;
+}
+
+
+.flex-item {
+  display: flex;
+}
+
+.flex-item div {
+  background: peachpuff;
+  border: 4px solid brown;
+  height: 100px;
+  width: 700px;
+  flex: 1 1 auto;
+  
+}
+
+.flex-item .two {
+  flex-shrink: 0;
 }
