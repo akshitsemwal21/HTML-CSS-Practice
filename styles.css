@@ -1,11 +1,54 @@
 .flex-container {
   display: flex;
  flex-direction: row; 
+ padding: 50px;
 }
 
 .flex-container div {
   background: peachpuff;
-  height: 80px;
+  height: 50px;
   border: 4px solid brown;
   flex:  1  1 auto;
 }
+
+.flex-reverse {
+  display: flex;
+ flex-direction: row-reverse; 
+ padding: 50px;
+}
+
+.flex-reverse div {
+  background: peachpuff;
+  height: 50px;
+  border: 4px solid brown;
+  flex:  1  1 auto;
+}
+
+.flex-column {
+  display: flex;
+ flex-direction: column; 
+ padding: 50px;
+}
+
+.flex-column div {
+  background: peachpuff;
+  height: 50px;
+  border: 4px solid brown;
+  flex:  1  1 auto;
+}
+
+.flex-columnrev {
+  display: flex;
+ flex-direction: column-reverse; 
+ padding: 50px;
+}
+
+.flex-columnrev div {
+  background: peachpuff;
+  height: 50px;
+  border: 4px solid brown;
+  flex:  1  1 auto;
+}
+
+
+
